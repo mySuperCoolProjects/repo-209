@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #ddd;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+
+  &:before {
+    content: '';
+    width: 2px;
+    height: 2px;
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    background: white;
+    border: 2px solid rgba(0, 0, 0, 0.8);
+    transform: translate(-50%, -50%);
+  }
+
+  &:after {
+    content: '';
+    width: 530px;
+    height: 530px;
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    background: white;
+    border: 8px solid rgba(0, 0, 0, 0.8);
+    transform: translate(-50%, -50%);
+    box-shadow: inset 4px 2px 3px rgba(0, 0, 0, 0.3),
+      4px 8px 19px -9px rgba(0, 0, 0, 0.5);
+  }
+}
